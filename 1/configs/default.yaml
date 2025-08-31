@@ -1,0 +1,30 @@
+# 数据配置
+data:
+  img_size: 300
+  batch_size: 8
+  num_workers: 4
+  train_csv: "data/processed/train_data.csv"
+  val_csv: "data/processed/val_data.csv"
+  test_csv: "data/processed/test_data.csv"
+
+# 模型配置
+model:
+  num_stn: 5
+  num_roi_classes: 6
+  pretrained: true
+
+# 训练配置
+training:
+  num_epochs: 50
+  initial_lr: 0.001s
+  weight_decay: 0.0001
+  lr_step_size: 20000
+  lr_gamma: 0.1
+  huber_delta: 12.0
+
+# 实验配置
+experiment:
+  name: "st_resnet_experiment"
+  save_dir: "experiments"
+  log_interval: 100
+  save_interval: 10
